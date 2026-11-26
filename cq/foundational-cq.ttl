@@ -1,0 +1,284 @@
+@prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+@prefix xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#> .
+@prefix xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#foundational-cq> a owl:Ontology ;
+    dc:title "gUFO-XQueryX 3.1 competency questions"@en ;
+    rdfs:comment "Imports, element alignment, the powertype, the processor, the run, and the forbidden subclasses."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-imports-gufo> a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xqueryx#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-imports-markup> a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xqueryx#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-imports-xquery> a cq:Question ;
+    cq:id "imports-xquery-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xqueryx#> owl:imports <https://hiltonroscoe.com/ns/gufo/xquery#language> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-element-complex> a cq:Question ;
+    cq:id "element-is-functional-complex" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { xqueryx:sampleModule a xqueryx:ModuleElement , xqueryx:XQueryXElement , gufo:FunctionalComplex }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-align-query> a cq:Question ;
+    cq:id "main-module-aligns-with-query" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xqueryx:MainModuleElement markup:alignsWith xquery31:Query }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-align-flwor> a cq:Question ;
+    cq:id "flwor-aligns-with-flwor" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xqueryx:FlworExprElement markup:alignsWith xquery31:FlworExpression }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-align-fn> a cq:Question ;
+    cq:id "function-decl-aligns-with-function-declaration" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xqueryx:FunctionDeclElement markup:alignsWith xquery31:FunctionDeclaration }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-align-expr> a cq:Question ;
+    cq:id "expr-aligns-with-expression" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xqueryx:ExprElement markup:alignsWith xpath31:Expression }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-align-for> a cq:Question ;
+    cq:id "for-clause-aligns-with-for-clause" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#>
+        PREFIX xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK {
+            xqueryx:ForClauseElement markup:alignsWith xquery31:ForClause .
+            xqueryx:ForExprElement markup:alignsWith xpath31:Expression .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-powertype> a cq:Question ;
+    cq:id "element-type-categorizes" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        ASK {
+            xqueryx:XQueryXElementType a gufo:Type ;
+                gufo:categorizes xqueryx:XQueryXElement .
+            xqueryx:MainModuleElement a xqueryx:XQueryXElementType ;
+                rdfs:subClassOf xqueryx:XQueryXElement .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-processor> a cq:Question ;
+    cq:id "processor-narrows-xquery-processor" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        ASK {
+            xqueryx:XQueryXProcessor rdfs:subClassOf xquery31:XQueryProcessor .
+            xqueryx:sampleProcessor a xqueryx:XQueryXProcessor .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-run> a cq:Question ;
+    cq:id "run-is-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        ASK {
+            xqueryx:XQueryXRun rdfs:subClassOf xquery31:QueryRun , gufo:Event .
+            xqueryx:sampleRun a xqueryx:XQueryXRun .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-translation> a cq:Question ;
+    cq:id "translation-is-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK {
+            xqueryx:sampleTranslation a xqueryx:XQueryXTranslation , gufo:Event .
+            xqueryx:sampleTranslation xqueryx:translatesDocument xqueryx:sampleDocument .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-wildcard> a cq:Question ;
+    cq:id "wildcard-is-element" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+        ASK {
+            xqueryx:WildcardElement rdfs:subClassOf xqueryx:XQueryXElement .
+            xqueryx:WildcardElement markup:alignsWith xpath31:NameTest .
+        }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-seq> a cq:Question ;
+    cq:id "sequence-type-element-aligns" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#>
+        PREFIX xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xqueryx:SequenceTypeElement markup:alignsWith xpath31:SequenceType }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-not-expr> a cq:Question ;
+    cq:id "element-not-expression" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+        @prefix xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#> .
+        @prefix gufo: <http://purl.org/nemo/gufo#> .
+        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xqueryx#probe-element-expression> a owl:Ontology .
+        xqueryx:MainModuleElement rdfs:subClassOf xpath31:Expression .
+        xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual .
+        gufo:FunctionalComplex owl:disjointWith gufo:AbstractIndividual .
+        xqueryx:probeElement a xqueryx:MainModuleElement .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-not-query> a cq:Question ;
+    cq:id "element-not-query" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+        @prefix xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#> .
+        @prefix gufo: <http://purl.org/nemo/gufo#> .
+        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xqueryx#probe-element-query> a owl:Ontology .
+        xqueryx:MainModuleElement rdfs:subClassOf xquery31:Query .
+        xquery31:Query rdfs:subClassOf gufo:AbstractIndividual .
+        gufo:FunctionalComplex owl:disjointWith gufo:AbstractIndividual .
+        xqueryx:probeQuery a xqueryx:MainModuleElement .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-not-fn> a cq:Question ;
+    cq:id "element-not-function-declaration" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+        @prefix xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#> .
+        @prefix gufo: <http://purl.org/nemo/gufo#> .
+        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xqueryx#probe-element-function> a owl:Ontology .
+        xqueryx:FunctionDeclElement rdfs:subClassOf xquery31:FunctionDeclaration .
+        xquery31:FunctionDeclaration rdfs:subClassOf gufo:AbstractIndividual .
+        gufo:FunctionalComplex owl:disjointWith gufo:AbstractIndividual .
+        xqueryx:probeFunction a xqueryx:FunctionDeclElement .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-not-type> a cq:Question ;
+    cq:id "element-not-sequence-type" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+        @prefix xpath31: <https://hiltonroscoe.com/ns/gufo/xpath31#> .
+        @prefix gufo: <http://purl.org/nemo/gufo#> .
+        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xqueryx#probe-element-type> a owl:Ontology .
+        xqueryx:SequenceTypeElement rdfs:subClassOf xpath31:SequenceType .
+        xpath31:SequenceType rdfs:subClassOf gufo:Type .
+        xqueryx:SequenceTypeElement rdfs:subClassOf gufo:Individual .
+        gufo:Individual owl:disjointWith gufo:Type .
+        xqueryx:probeSequenceType a xqueryx:SequenceTypeElement .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#cq-disjoint-run> a cq:Question ;
+    cq:id "element-disjoint-run" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xqueryx:XQueryXElement ;
+    cq:right xqueryx:XQueryXRun .

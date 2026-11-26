@@ -1,0 +1,65 @@
+FILE references/REC-xqueryx-31-20170321.html
+SECTIONS
+xqueryx-3-1		  XQueryX 3.1           
+w3c-recommendation-21-march-2017	xqueryx-3-1	  W3C Recommendation 21 March 2017          
+abstract	xqueryx-3-1	  Abstract          
+status-of-this-document	xqueryx-3-1	  Status of this Document          
+toc	xqueryx-3-1	  Table of Contents          
+1-introduction	xqueryx-3-1	  1 Introduction             
+2-mapping-the-xquery-syntax	xqueryx-3-1	  2 Mapping the XQuery Syntax             
+3-examples-from-the-xml-query-use-cases-in-xml-syntax	xqueryx-3-1	  3 Examples from the XML Query Use Cases in XML Syntax             
+3-1-example-1	3-examples-from-the-xml-query-use-cases-in-xml-syntax	  3.1 Example 1                
+3-1-1-xquery-solution-in-xquery-use-cases	3-1-example-1	  3.1.1 XQuery solution in XQuery Use Cases:                   
+3-1-2-a-solution-in-xqueryx	3-1-example-1	  3.1.2 A Solution in XQueryX:                   
+3-1-3-transformation-of-xqueryx-solution-into-xquery	3-1-example-1	  3.1.3 Transformation of XQueryX Solution into XQuery                   
+3-1-4-corresponding-grammar-abstract-parse-tree	3-1-example-1	  3.1.4 Corresponding Grammar Abstract Parse Tree                   
+3-2-example-2	3-examples-from-the-xml-query-use-cases-in-xml-syntax	  3.2 Example 2                
+3-2-1-xquery-solution-in-xquery-use-cases	3-2-example-2	  3.2.1 XQuery solution in XQuery Use Cases:                   
+3-2-2-a-solution-in-xqueryx	3-2-example-2	  3.2.2 A solution in XQueryX:                   
+3-2-3-transformation-of-xqueryx-solution-into-xquery	3-2-example-2	  3.2.3 Transformation of XQueryX Solution into XQuery                   
+3-3-example-3	3-examples-from-the-xml-query-use-cases-in-xml-syntax	  3.3 Example 3                
+3-3-1-xquery-solution-in-xquery-use-cases	3-3-example-3	  3.3.1 XQuery solution in XQuery Use Cases:                   
+3-3-2-a-solution-in-xqueryx	3-3-example-3	  3.3.2 A solution in XQueryX:                   
+3-3-3-transformation-of-xqueryx-solution-into-xquery	3-3-example-3	  3.3.3 Transformation of XQueryX Solution into XQuery                   
+3-4-example-4	3-examples-from-the-xml-query-use-cases-in-xml-syntax	  3.4 Example 4                
+3-4-1-xquery-solution-in-xquery-use-cases	3-4-example-4	  3.4.1 XQuery solution in XQuery Use Cases:                   
+3-4-2-a-solution-in-xqueryx	3-4-example-4	  3.4.2 A solution in XQueryX:                   
+3-4-3-transformation-of-xqueryx-solution-into-xquery	3-4-example-4	  3.4.3 Transformation of XQueryX Solution into XQuery                   
+4-an-xml-schema-for-the-xquery-xml-syntax	xqueryx-3-1	  4 An XML Schema for the XQuery XML Syntax             
+5-conformance	xqueryx-3-1	  5 Conformance             
+a-references	xqueryx-3-1	  A References             
+RFC3023	xqueryx-3-1	  B Transforming XQueryX to XQuery             
+c-the-application-xquery-xml-media-type	xqueryx-3-1	  C The  application/xquery+xml  Media Type             
+c-1-introduction	c-the-application-xquery-xml-media-type	  C.1 Introduction                
+c-2-registration-of-mime-media-type-application-xquery-xml	c-the-application-xquery-xml-media-type	  C.2 Registration of MIME Media Type  application/xquery+xml                                    
+c-2-1-encoding-considerations	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.1 Encoding Considerations                   
+c-2-2-security-considerations	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.2 Security Considerations                   
+c-2-3-interoperability-considerations	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.3 Interoperability Considerations                   
+c-2-4-published-specification	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.4 Published specification                   
+c-2-5-applications-that-use-this-media-type	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.5 Applications That Use This Media Type                   
+c-2-6-additional-information	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.6 Additional Information                   
+c-2-6-1-recognizing-xquery-files-magic-numbers	c-2-6-additional-information	  C.2.6.1 Recognizing XQuery Files ("Magic Numbers")                      
+c-2-6-2-file-extensions	c-2-6-additional-information	  C.2.6.2 File Extensions                      
+c-2-6-3-macintosh-file-type-code-s	c-2-6-additional-information	  C.2.6.3 Macintosh File Type Code(s)                      
+c-2-7-person-and-email-address-to-contact-for-further-information	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.7 Person and Email Address to Contact For Further Information                   
+c-2-8-intended-usage	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.8 Intended Usage                   
+c-2-9-restrictions-on-usage	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.9 Restrictions on usage                   
+c-2-10-author-change-controller	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.10 Author/Change Controller                   
+c-2-11-fragment-identifiers	c-2-registration-of-mime-media-type-application-xquery-xml	  C.2.11 Fragment Identifiers                   
+d-change-log-non-normative	xqueryx-3-1	  D Change log (Non-Normative)             
+d-1-incompatibilities	d-change-log-non-normative	  D.1 Incompatibilities                
+d-1-1-incompatibilities-introduced-during-the-working-draft-period	d-1-incompatibilities	  D.1.1 Incompatibilities introduced during the Working Draft period                   
+d-1-2-incompatibilities-introduced-before-publication-of-the-first-public-working-draft	d-1-incompatibilities	  D.1.2 Incompatibilities introduced before publication of the First Public Working                      Draft                   
+d-2-substantive-changes	d-change-log-non-normative	  D.2 Substantive changes                
+d-2-1-substantive-changes-introduced-during-the-last-call-period	d-2-substantive-changes	  D.2.1 Substantive changes introduced during the Last Call period                   
+d-2-2-substantive-changes-introduced-during-the-working-draft-period	d-2-substantive-changes	  D.2.2 Substantive changes introduced during the Working Draft period                   
+d-2-3-substantive-changes-introduced-before-publication-of-the-first-public-working-draft	d-2-substantive-changes	  D.2.3 Substantive changes introduced before publication of the First Public Working                      Draft                   
+d-3-minor-and-editorial-changes	d-change-log-non-normative	  D.3 Minor and Editorial changes                
+d-3-1-minor-and-editorial-introduced-during-the-last-call-period	d-3-minor-and-editorial-changes	  D.3.1 Minor and Editorial introduced during the Last Call period                   
+d-3-2-minor-and-editorial-introduced-during-the-working-draft-period	d-3-minor-and-editorial-changes	  D.3.2 Minor and Editorial introduced during the Working Draft period                   
+d-3-3-minor-and-editorial-introduced-before-publication-of-the-first-public-working-draft	d-3-minor-and-editorial-changes	  D.3.3 Minor and Editorial introduced before publication of the First Public Working                      Draft                   
+PRODUCTIONS
+44	Wildcard	4-an-xml-schema-for-the-xquery-xml-syntax
+PROVISIONS
+5-conformance	MUST	[Definition: MUST means that the item is an absolute requirement of the specification.] [Definition: SHOULD means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.] [Definition: MAY means that an item is truly optional.] An XQueryX processor that claims to conform to this specification MUST implement the XQueryX syntax as defined in 4 An XML Schema for the XQuery XML Syntax of this specification and include a claim of Minimal Conformance as defined in [XQuery 3.1: An XML Query Language] , Section 5.1 Minimal Conformance XQ31 .
+5-conformance	MAY	In addition to a claim of Minimal Conformance, it MAY claim conformance to one or more optional features defined in [XQuery 3.1: An XML Query Language] , Section 5.2 Optional Features XQ31 .
