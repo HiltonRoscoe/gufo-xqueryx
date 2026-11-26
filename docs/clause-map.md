@@ -38,6 +38,48 @@ xquery31:QueryRun rdfs:subClassOf gufo:Event, skos:definition "An event in which
 
 No clause was stopped. Each false axiom above is named.
 
+## Part alignments
+
+An element aligns with the construct it spells. A wrapper aligns with the expression it wraps. A list aligns with the list. A binding aligns with the binding. The container element keeps the container's class. Where the 2017 ontology has no class for the production, the comment on the alignment triple says so and names the closest class of that element's own construct. The false owner axiom is that comment. None of these rows is a subclass.
+
+| Element | Spelled construct | Aligns with |
+|---|---|---|
+| functionItem | The filterExpr group. The left-hand filter expression. | xpath31:FilterExpression |
+| dynamicFunctionInvocationExpr | The call. | xpath31:DynamicFunctionCall |
+| occurrenceIndicator | The marker ?, *, or +. No occurrence-indicator class. Not the sequence type. | xpath31:SequenceTypeExpression |
+| sequenceType | The sequence type. | xpath31:SequenceType |
+| forClauseItem | One binding. ForBinding has no separate class. | xpath31:VariableBinding |
+| forClause | The clause. | xquery31:ForClause |
+| letClauseItem | One binding. LetBinding has no separate class. | xpath31:VariableBinding |
+| letClause | The clause. | xquery31:LetClause |
+| windowStartCondition | The start condition. No window-start class. Not the window clause. | xpath31:Predicate |
+| windowEndCondition | The end condition. No window-end class. Not the window clause. | xpath31:Predicate |
+| windowClause | The window clause. | xquery31:WindowClause |
+| groupingSpec | One grouping specification. No grouping-spec class. Not the group-by clause. | xpath31:VariableBinding |
+| groupByClause | The clause. | xquery31:GroupByClause |
+| orderBySpec | One ordering specification. No order-spec class. Not the order-by clause. | xpath31:Expression |
+| orderByClause | The clause. | xquery31:OrderByClause |
+| ifClause, thenClause, elseClause | Each is an exprWrapper. | xpath31:Expression |
+| ifThenElseExpr | The conditional. | xpath31:ConditionalExpression |
+| quantifiedExprInClause | One binding. Not the quantified expression. | xpath31:VariableBinding |
+| quantifiedExpr | The quantified expression. | xpath31:QuantifiedExpression |
+| switchExprCaseClause | One case clause. SwitchCaseClause has no 2017 class. | xpath31:Expression |
+| switchExprDefaultClause | The default clause. That clause has no 2017 class. | xpath31:Expression |
+| switchExpr | The switch. | xquery31:SwitchExpression |
+| typeswitchExprCaseClause | One case clause. CaseClause has no 2017 class. | xpath31:Expression |
+| typeswitchExprDefaultClause | The default clause. That clause has no 2017 class. | xpath31:Expression |
+| typeswitchExpr | The typeswitch. | xquery31:TypeswitchExpression |
+| tryClause | An exprWrapper for the try target. | xpath31:Expression |
+| catchClause | The catch. CatchClause has no 2017 class. | xpath31:DynamicError |
+| tryCatchExpr | The try/catch expression. | xquery31:TryCatchExpression |
+| mapConstructorEntry | One entry. MapConstructorEntry has no 2017 class. Not the constructor. | xpath31:Expression |
+| mapConstructor | The constructor. | xpath31:MapConstructor |
+| arrayElem | An exprWrapper. | xpath31:Expression |
+| squareArray, curlyArray | The constructors. | xpath31:ArrayConstructor |
+| arguments | An exprOrPlaceholderList. ArgumentList has no 2017 class. Not one expression. | xpath31:SequenceExpression |
+| predicates | An exprList. PredicateList has no 2017 class. Not one predicate. | xpath31:SequenceExpression |
+| predicate | One predicate. | xpath31:Predicate |
+
 ## Modules
 
 | Module | Role |

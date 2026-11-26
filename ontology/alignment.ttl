@@ -15,6 +15,11 @@
 # xpath31:SequenceType rdfs:subClassOf gufo:Type, skos:definition "A type of sequence. It categorizes sequences. It is not itself a sequence." gufo:Individual is owl:disjointWith gufo:Type. An XQueryX element is a functional complex, so it is an individual and not that type.
 # forExpr and letExpr align with xpath31:Expression. They do not align with xpath31:ForExpression or xpath31:LetExpression.
 # A FLWOR for clause aligns with xquery31:ForClause.
+# A part aligns with the construct that part spells. A wrapper aligns with the expression it wraps.
+# A list aligns with the list. A binding aligns with the binding. The container keeps the container's class.
+# Where the 2017 ontology has no class for that production, the rdfs:comment on the alignment triple says so
+# and names the closest existing class of that element's own construct. The comment names the false owner axiom.
+# None of those triples is a subclass.
 # This module does not import https://hiltonroscoe.com/ns/gufo/xquery#language.
 # This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
 
@@ -33,7 +38,12 @@ xqueryx:ContextItemExprElement markup:alignsWith xpath31:ContextItemExpression .
 xqueryx:ArgExprElement markup:alignsWith xpath31:Expression .
 xqueryx:ExtensionExprElement markup:alignsWith xquery31:ExtensionExpression .
 xqueryx:SimpleMapExprElement markup:alignsWith xpath31:SimpleMapExpression .
-xqueryx:ArgumentsElement markup:alignsWith xpath31:Expression .
+xqueryx:ArgumentsElement markup:alignsWith xpath31:SequenceExpression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:ArgumentsElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:SequenceExpression ;
+    rdfs:comment "arguments is an exprOrPlaceholderList. ArgumentList has no 2017 class. It is not one expression, and it is not the call that contains the list. The closest list class is xpath31:SequenceExpression. This owner axiom is false of the element: xpath31:SequenceExpression is a subclass of xpath31:Expression, skos:definition \"An expression that builds a sequence by concatenation or by the range operator.\" An argument list is not that operator. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:FunctionCallExprElement markup:alignsWith xpath31:FunctionCall .
 xqueryx:ConstructorFunctionExprElement markup:alignsWith xpath31:FunctionCall .
 xqueryx:SequenceExprElement markup:alignsWith xpath31:SequenceExpression .
@@ -88,7 +98,12 @@ xqueryx:ItemTypeElement markup:alignsWith xpath31:SequenceType .
 xqueryx:ContextItemTypeElement markup:alignsWith xpath31:SequenceType .
 xqueryx:AnyItemTypeElement markup:alignsWith xpath31:SequenceType .
 xqueryx:VoidSequenceTypeElement markup:alignsWith xpath31:SequenceType .
-xqueryx:OccurrenceIndicatorElement markup:alignsWith xpath31:SequenceType .
+xqueryx:OccurrenceIndicatorElement markup:alignsWith xpath31:SequenceTypeExpression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:OccurrenceIndicatorElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:SequenceTypeExpression ;
+    rdfs:comment "occurrenceIndicator is the marker ?, *, or +. The 2017 ontology has no occurrence-indicator class. xpath31:SequenceType is the sequence type, the container, and the marker is not that type. The closest existing class that is still about a sequence type, and is not that container, is xpath31:SequenceTypeExpression. This owner axiom is false of the element: xpath31:SequenceTypeExpression is a subclass of xpath31:Expression, skos:definition \"An expression that tests, casts, or treats a value against a sequence type.\" The marker is not that expression. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:SequenceTypeElement markup:alignsWith xpath31:SequenceType .
 xqueryx:TypeDeclarationElement markup:alignsWith xpath31:SequenceType .
 xqueryx:SequenceTypeUnionElement markup:alignsWith xpath31:SequenceType .
@@ -96,49 +111,129 @@ xqueryx:TypedVariableBindingElement markup:alignsWith xpath31:VariableBinding .
 xqueryx:PositionalVariableBindingElement markup:alignsWith xpath31:VariableBinding .
 xqueryx:VariableBindingElement markup:alignsWith xpath31:VariableBinding .
 xqueryx:ForExprElement markup:alignsWith xpath31:Expression .
-xqueryx:ForClauseItemElement markup:alignsWith xquery31:ForClause .
+xqueryx:ForClauseItemElement markup:alignsWith xpath31:VariableBinding .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:ForClauseItemElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:VariableBinding ;
+    rdfs:comment "forClauseItem is one binding. ForBinding has no separate 2017 class. The for clause stays xquery31:ForClause. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"The binding of a variable name to one sequence.\" The element is a functional complex, not that abstract individual."@en .
 xqueryx:ForClauseElement markup:alignsWith xquery31:ForClause .
 xqueryx:LetExprElement markup:alignsWith xpath31:Expression .
-xqueryx:LetClauseItemElement markup:alignsWith xquery31:LetClause .
+xqueryx:LetClauseItemElement markup:alignsWith xpath31:VariableBinding .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:LetClauseItemElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:VariableBinding ;
+    rdfs:comment "letClauseItem is one binding. LetBinding has no separate 2017 class. The let clause stays xquery31:LetClause. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"The binding of a variable name to one sequence.\" The element is a functional complex, not that abstract individual."@en .
 xqueryx:LetClauseElement markup:alignsWith xquery31:LetClause .
 xqueryx:WindowClauseElement markup:alignsWith xquery31:WindowClause .
 xqueryx:BindingSequenceElement markup:alignsWith xpath31:Expression .
 xqueryx:TumblingWindowClauseElement markup:alignsWith xquery31:TumblingWindow .
 xqueryx:SlidingWindowClauseElement markup:alignsWith xquery31:SlidingWindow .
 xqueryx:WinStartExprElement markup:alignsWith xpath31:Expression .
-xqueryx:WindowStartConditionElement markup:alignsWith xquery31:WindowClause .
+xqueryx:WindowStartConditionElement markup:alignsWith xpath31:Predicate .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:WindowStartConditionElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Predicate ;
+    rdfs:comment "windowStartCondition is the start condition. WindowStartCondition has no 2017 class. xquery31:WindowClause is the window clause, the container. The closest condition class is xpath31:Predicate. This owner axiom is false of the element: xpath31:Predicate rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"A condition attached to a step or a filter. It is evaluated once per candidate item.\" A window start condition is not attached to a step or a filter. The element is a functional complex, not that abstract individual."@en .
 xqueryx:WinEndExprElement markup:alignsWith xpath31:Expression .
-xqueryx:WindowEndConditionElement markup:alignsWith xquery31:WindowClause .
+xqueryx:WindowEndConditionElement markup:alignsWith xpath31:Predicate .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:WindowEndConditionElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Predicate ;
+    rdfs:comment "windowEndCondition is the end condition. WindowEndCondition has no 2017 class. xquery31:WindowClause is the window clause, the container. The closest condition class is xpath31:Predicate. This owner axiom is false of the element: xpath31:Predicate rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"A condition attached to a step or a filter. It is evaluated once per candidate item.\" A window end condition is not attached to a step or a filter. The element is a functional complex, not that abstract individual."@en .
 xqueryx:CountClauseElement markup:alignsWith xquery31:CountClause .
 xqueryx:WhereClauseElement markup:alignsWith xquery31:WhereClause .
 xqueryx:GroupByClauseElement markup:alignsWith xquery31:GroupByClause .
 xqueryx:VarValueElement markup:alignsWith xpath31:Expression .
-xqueryx:GroupingSpecElement markup:alignsWith xquery31:GroupByClause .
+xqueryx:GroupingSpecElement markup:alignsWith xpath31:VariableBinding .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:GroupingSpecElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:VariableBinding ;
+    rdfs:comment "groupingSpec is one grouping specification. GroupingSpec has no 2017 class. xquery31:GroupByClause is the clause. The spec names one grouping variable. The closest class is xpath31:VariableBinding. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"The binding of a variable name to one sequence.\" The element is a functional complex, not that abstract individual."@en .
 xqueryx:OrderByExprElement markup:alignsWith xpath31:Expression .
-xqueryx:OrderBySpecElement markup:alignsWith xquery31:OrderByClause .
+xqueryx:OrderBySpecElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:OrderBySpecElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "orderBySpec is one ordering specification. OrderSpec has no 2017 class. xquery31:OrderByClause is the clause. The spec's key is an expression. The optional modifier is not xquery31:EmptyOrderMode and not xquery31:OrderingMode. The closest class of the key is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:OrderByClauseElement markup:alignsWith xquery31:OrderByClause .
 xqueryx:ReturnClauseElement markup:alignsWith xquery31:ReturnClause .
 xqueryx:FlworExprElement markup:alignsWith xquery31:FlworExpression .
-xqueryx:IfClauseElement markup:alignsWith xpath31:ConditionalExpression .
-xqueryx:ThenClauseElement markup:alignsWith xpath31:ConditionalExpression .
-xqueryx:ElseClauseElement markup:alignsWith xpath31:ConditionalExpression .
+xqueryx:IfClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:IfClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "ifClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
+xqueryx:ThenClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:ThenClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "thenClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
+xqueryx:ElseClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:ElseClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "elseClause is an exprWrapper. ifThenElseExpr is the conditional. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:IfThenElseExprElement markup:alignsWith xpath31:ConditionalExpression .
 xqueryx:SourceExprElement markup:alignsWith xpath31:Expression .
-xqueryx:QuantifiedExprInClauseElement markup:alignsWith xpath31:QuantifiedExpression .
+xqueryx:QuantifiedExprInClauseElement markup:alignsWith xpath31:VariableBinding .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:QuantifiedExprInClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:VariableBinding ;
+    rdfs:comment "quantifiedExprInClause is one binding. The quantified expression stays xpath31:QuantifiedExpression. This owner axiom is false of the element: xpath31:VariableBinding rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"The binding of a variable name to one sequence.\" The element is a functional complex, not that abstract individual."@en .
 xqueryx:PredicateExprElement markup:alignsWith xpath31:Expression .
 xqueryx:QuantifiedExprElement markup:alignsWith xpath31:QuantifiedExpression .
 xqueryx:SwitchCaseExprElement markup:alignsWith xpath31:Expression .
 xqueryx:ResultExprElement markup:alignsWith xpath31:Expression .
-xqueryx:SwitchExprCaseClauseElement markup:alignsWith xquery31:SwitchExpression .
-xqueryx:SwitchExprDefaultClauseElement markup:alignsWith xquery31:SwitchExpression .
+xqueryx:SwitchExprCaseClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:SwitchExprCaseClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "switchExprCaseClause is one case clause. SwitchCaseClause has no 2017 class. xquery31:SwitchExpression is the switch. The case operands and the result are expressions. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
+xqueryx:SwitchExprDefaultClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:SwitchExprDefaultClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "switchExprDefaultClause is the default clause. That clause has no 2017 class. xquery31:SwitchExpression is the switch. The result is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:SwitchExprElement markup:alignsWith xquery31:SwitchExpression .
-xqueryx:TypeswitchExprCaseClauseElement markup:alignsWith xquery31:TypeswitchExpression .
-xqueryx:TypeswitchExprDefaultClauseElement markup:alignsWith xquery31:TypeswitchExpression .
+xqueryx:TypeswitchExprCaseClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:TypeswitchExprCaseClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "typeswitchExprCaseClause is one case clause. CaseClause has no 2017 class. xquery31:TypeswitchExpression is the typeswitch. The sequence type stays on the child element. The result of the clause is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
+xqueryx:TypeswitchExprDefaultClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:TypeswitchExprDefaultClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "typeswitchExprDefaultClause is the default clause. That clause has no 2017 class. xquery31:TypeswitchExpression is the typeswitch. The result is an expression. The closest class of the clause is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:TypeswitchExprElement markup:alignsWith xquery31:TypeswitchExpression .
-xqueryx:TryClauseElement markup:alignsWith xquery31:TryCatchExpression .
+xqueryx:TryClauseElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:TryClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "tryClause is an exprWrapper for the try target. tryCatchExpr is the try/catch expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:TryCatchExprElement markup:alignsWith xquery31:TryCatchExpression .
 xqueryx:CatchExprElement markup:alignsWith xpath31:Expression .
-xqueryx:CatchClauseElement markup:alignsWith xquery31:TryCatchExpression .
+xqueryx:CatchClauseElement markup:alignsWith xpath31:DynamicError .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:CatchClauseElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:DynamicError ;
+    rdfs:comment "catchClause is the catch. CatchClause has no 2017 class. xquery31:TryCatchExpression is the try/catch expression. The closest class of the error the catch names is xpath31:DynamicError. This owner axiom is false of the element: xpath31:DynamicError rdfs:subClassOf markup:Violation, skos:definition \"A situation in which dynamic evaluation of an expression fails.\" The element is a functional complex, not that situation."@en .
 xqueryx:InstanceOfExprElement markup:alignsWith xpath31:InstanceOfExpression .
 xqueryx:TreatExprElement markup:alignsWith xpath31:TreatExpression .
 xqueryx:CastableExprElement markup:alignsWith xpath31:CastableExpression .
@@ -168,15 +263,35 @@ xqueryx:NamedFunctionRefElement markup:alignsWith xpath31:NamedFunctionReference
 xqueryx:AnnotationElement markup:alignsWith xquery31:Annotation .
 xqueryx:FunctionBodyElement markup:alignsWith xpath31:Expression .
 xqueryx:InlineFunctionExprElement markup:alignsWith xpath31:InlineFunctionExpression .
-xqueryx:FunctionItemElement markup:alignsWith xpath31:DynamicFunctionCall .
-xqueryx:PredicatesElement markup:alignsWith xpath31:Predicate .
+xqueryx:FunctionItemElement markup:alignsWith xpath31:FilterExpression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:FunctionItemElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:FilterExpression ;
+    rdfs:comment "functionItem contains the filterExpr group. It is the left-hand filter expression. dynamicFunctionInvocationExpr is the call. This owner axiom is false of the element: xpath31:FilterExpression rdfs:subClassOf xpath31:PostfixExpression, skos:definition \"A postfix expression that keeps the items of a sequence for which a predicate holds.\" xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
+xqueryx:PredicatesElement markup:alignsWith xpath31:SequenceExpression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:PredicatesElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:SequenceExpression ;
+    rdfs:comment "predicates is an exprList. PredicateList has no 2017 class. xpath31:Predicate is one predicate. The step, the filter, and the call are the containers. The closest list class is xpath31:SequenceExpression. This owner axiom is false of the element: xpath31:SequenceExpression is a subclass of xpath31:Expression, skos:definition \"An expression that builds a sequence by concatenation or by the range operator.\" A predicate list is not that operator. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:DynamicFunctionInvocationExprElement markup:alignsWith xpath31:DynamicFunctionCall .
 xqueryx:MapConstructorElement markup:alignsWith xpath31:MapConstructor .
 xqueryx:MapKeyExprElement markup:alignsWith xpath31:Expression .
 xqueryx:MapValueExprElement markup:alignsWith xpath31:Expression .
-xqueryx:MapConstructorEntryElement markup:alignsWith xpath31:MapConstructor .
+xqueryx:MapConstructorEntryElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:MapConstructorEntryElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "mapConstructorEntry is one entry. MapConstructorEntry has no 2017 class. xpath31:MapConstructor is the constructor. The entry is a key expression and a value expression. The closest class is xpath31:Expression. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:ArrayConstructorElement markup:alignsWith xpath31:ArrayConstructor .
-xqueryx:ArrayElemElement markup:alignsWith xpath31:ArrayConstructor .
+xqueryx:ArrayElemElement markup:alignsWith xpath31:Expression .
+[] a owl:Axiom ;
+    owl:annotatedSource xqueryx:ArrayElemElement ;
+    owl:annotatedProperty markup:alignsWith ;
+    owl:annotatedTarget xpath31:Expression ;
+    rdfs:comment "arrayElem is an exprWrapper. squareArray and curlyArray are the constructors. This owner axiom is false of the element: xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set."@en .
 xqueryx:SquareArrayElement markup:alignsWith xpath31:ArrayConstructor .
 xqueryx:CurlyArrayElement markup:alignsWith xpath31:ArrayConstructor .
 xqueryx:StringConstructorInterpolationElement markup:alignsWith xpath31:EnclosedExpression .
