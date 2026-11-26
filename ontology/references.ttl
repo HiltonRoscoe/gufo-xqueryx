@@ -1,0 +1,63 @@
+@prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Citation records. This module imports the citation vocabulary.
+# The reasoned spine does not. This module does not import the spine IRI.
+# Where cit:citedEdition differs from cit:modeledEdition, no audited file imports that ontology.
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-XQueryX 3.1 citation records"@en ;
+    rdfs:comment "Citations for XQueryX 3.1, 21 March 2017. The XQuery language module is the import. Earlier XQueryX editions are citations."@en .
+
+xqueryx:pinnedRecommendation a markup:Recommendation ;
+    rdfs:label "XML Syntax for XQuery (XQueryX) 3.1, 21 March 2017"@en ;
+    rdfs:comment "The pinned recommendation. This version is https://www.w3.org/TR/2017/REC-xqueryx-31-20170321/. No corrigendum is in force."@en .
+
+xqueryx:xquery31 a markup:ReferencedPublication ;
+    rdfs:label "XQuery 3.1: An XML Query Language, W3C Recommendation 21 March 2017"@en ;
+    cit:citedEdition "XQuery 3.1: An XML Query Language, W3C Recommendation 21 March 2017" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xquery#> ;
+    rdfs:comment "The bibliography names XQuery 3.1: An XML Query Language, 21 March 2017, this version https://www.w3.org/TR/2017/REC-xquery-31-20170321/. That is the same document, edition, and date as the spine comment at c99fe3e18f7c6c388a0f9e24cd2f240938327009. The cited edition is that bibliographic entry. The language module is imported because no xquery31:XQueryProcessor axiom is false of an XQueryX processor. An element is not a subclass. xpath31:Expression rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"An XPath 3.1 expression. Its value is one sequence.\", and the class comment says this class is not an element and not a node-set. xquery31:Query rdfs:subClassOf gufo:AbstractIndividual, skos:definition \"A main module: a prolog together with one query body. The text is what a run executes. The text is a separate individual from the run.\", and the class comment says the query is not an event, not an expression, and not the element that spells it. xquery31:FunctionDeclaration rdfs:subClassOf xquery31:PrologComponent, skos:definition \"A prolog declaration that names a function, its parameters, and either a body expression or an external implementation. The function item is the XDM class.\", and the class comment says the declaration is not a function item and not the element that spells it. xpath31:SequenceType rdfs:subClassOf gufo:Type, skos:definition \"A type of sequence. It categorizes sequences. It is not itself a sequence.\" gufo:Individual is owl:disjointWith gufo:Type. An XQueryX element is a functional complex, so it is an individual and not that type."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xquery#> cit:modeledEdition "XQuery 3.1: An XML Query Language, W3C Recommendation 21 March 2017" .
+
+xqueryx:xqueryx30 a markup:ReferencedPublication ;
+    rdfs:label "XQueryX 3.0, 08 April 2014"@en ;
+    cit:citedEdition "XQueryX 3.0, 08 April 2014" ;
+    rdfs:comment "Earlier edition. This version is https://www.w3.org/TR/2014/REC-xqueryx-30-20140408/. XQueryX 3.1 is compatible with it. Not imported. No modeled edition is claimed for it."@en .
+
+xqueryx:xqueryx10 a markup:ReferencedPublication ;
+    rdfs:label "XQueryX 1.0, 14 December 2010"@en ;
+    cit:citedEdition "XQueryX 1.0, 14 December 2010" ;
+    rdfs:comment "Earlier edition. XML Syntax for XQuery 1.0 (XQueryX), W3C Recommendation 14 December 2010, second edition revised 7 September 2015, https://www.w3.org/TR/2010/REC-xqueryx-20101214/. Not imported. No modeled edition is claimed for it."@en .
+
+xqueryx:functions31 a markup:ReferencedPublication ;
+    rdfs:label "XQuery and XPath Functions and Operators 3.1, 21 March 2017"@en ;
+    cit:citedEdition "XQuery and XPath Functions and Operators 3.1, 21 March 2017" ;
+    rdfs:comment "Bibliography entry, this version https://www.w3.org/TR/2017/REC-xpath-functions-31-20170321/. Missing owner https://hiltonroscoe.com/ns/gufo/xpath-functions#. Not imported and not redeclared."@en .
+
+xqueryx:formalSemantics a markup:ReferencedPublication ;
+    rdfs:label "XQuery 1.0 and XPath 2.0 Formal Semantics (Second Edition), 14 December 2010"@en ;
+    cit:citedEdition "XQuery 1.0 and XPath 2.0 Formal Semantics (Second Edition), 14 December 2010" ;
+    rdfs:comment "Bibliography entry, this version https://www.w3.org/TR/2010/REC-xquery-semantics-20101214/. The inference rules are not OWL class axioms. Not axiomatized and not imported."@en .
+
+xqueryx:useCases a markup:ReferencedPublication ;
+    rdfs:label "XML Query Use Cases, 24 April 2014"@en ;
+    cit:citedEdition "XML Query Use Cases, 24 April 2014" ;
+    rdfs:comment "Bibliography entry, a Note, this version https://www.w3.org/TR/2007/NOTE-xquery-use-cases-20140424/. Not imported."@en .
+
+xqueryx:rfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    cit:citedEdition "RFC 2119" ;
+    rdfs:comment "Key words for requirement levels. Cited. Not an ontology import."@en .
+
+xqueryx:rfc3023 a markup:ReferencedPublication ;
+    rdfs:label "RFC 3023"@en ;
+    cit:citedEdition "RFC 3023" ;
+    rdfs:comment "XML media types, or its successors. Cited. Not an ontology import."@en .

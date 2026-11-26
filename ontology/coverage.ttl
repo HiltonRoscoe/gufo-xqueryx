@@ -1,0 +1,287 @@
+@prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#coverage> a owl:Ontology ;
+    dc:title "gUFO-XQueryX 3.1 clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Not part of the reasoned ontology."@en .
+
+xqueryx:Coverage_w3c_recommendation_21_march_2017 a cov:ClauseCoverage ;
+    cov:clauseNumber "w3c-recommendation-21-march-2017" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXRecommendation ;
+    rdfs:label "w3c-recommendation-21-march-2017 coverage"@en .
+
+xqueryx:Coverage_abstract a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXLanguage ;
+    rdfs:label "abstract coverage"@en .
+
+xqueryx:Coverage_status_of_this_document a cov:ClauseCoverage ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The status section is the W3C process notice for this recommendation. OWL 2 DL has no axiom for the process state of a publication." ;
+    rdfs:label "status-of-this-document coverage"@en .
+
+xqueryx:Coverage_toc a cov:ClauseCoverage ;
+    cov:clauseNumber "toc" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A table of contents is editorial navigation among headings. OWL 2 DL has no class whose instances are heading offsets." ;
+    rdfs:label "toc coverage"@en .
+
+xqueryx:Coverage_1_introduction a cov:ClauseCoverage ;
+    cov:clauseNumber "1-introduction" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXLanguage ;
+    rdfs:label "1-introduction coverage"@en .
+
+xqueryx:Coverage_2_mapping_the_xquery_syntax a cov:ClauseCoverage ;
+    cov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXElementType ;
+    cov:addressedBy xqueryx:XQueryXTranslation ;
+    rdfs:label "2-mapping-the-xquery-syntax coverage"@en .
+
+xqueryx:Coverage_3_1_1_xquery_solution_in_xquery_use_cases a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-1-xquery-solution-in-xquery-use-cases" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The example query text is an XQuery query. Its class is xquery31:Query, owned by https://hiltonroscoe.com/ns/gufo/xquery#. This module does not redeclare that class. OWL 2 DL has no axiom that stores the example character sequence as the identity of that query." ;
+    rdfs:label "3-1-1-xquery-solution-in-xquery-use-cases coverage"@en .
+
+xqueryx:Coverage_3_1_2_a_solution_in_xqueryx a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-2-a-solution-in-xqueryx" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:sampleModule ;
+    rdfs:label "3-1-2-a-solution-in-xqueryx coverage"@en .
+
+xqueryx:Coverage_3_1_3_transformation_of_xqueryx_solution_into_xquery a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXTranslation ;
+    rdfs:label "3-1-3-transformation-of-xqueryx-solution-into-xquery coverage"@en .
+
+xqueryx:Coverage_3_1_4_corresponding_grammar_abstract_parse_tree a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-4-corresponding-grammar-abstract-parse-tree" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The abstract parse tree of one example is a token tree. OWL 2 DL has no production that stores that tree." ;
+    rdfs:label "3-1-4-corresponding-grammar-abstract-parse-tree coverage"@en .
+
+xqueryx:Coverage_3_2_1_xquery_solution_in_xquery_use_cases a cov:ClauseCoverage ;
+    cov:clauseNumber "3-2-1-xquery-solution-in-xquery-use-cases" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The example query text is an XQuery query. Its class is xquery31:Query, owned by https://hiltonroscoe.com/ns/gufo/xquery#. This module does not redeclare that class. OWL 2 DL has no axiom that stores the example character sequence as the identity of that query." ;
+    rdfs:label "3-2-1-xquery-solution-in-xquery-use-cases coverage"@en .
+
+xqueryx:Coverage_3_2_2_a_solution_in_xqueryx a cov:ClauseCoverage ;
+    cov:clauseNumber "3-2-2-a-solution-in-xqueryx" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:sampleModule ;
+    rdfs:label "3-2-2-a-solution-in-xqueryx coverage"@en .
+
+xqueryx:Coverage_3_2_3_transformation_of_xqueryx_solution_into_xquery a cov:ClauseCoverage ;
+    cov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXTranslation ;
+    rdfs:label "3-2-3-transformation-of-xqueryx-solution-into-xquery coverage"@en .
+
+xqueryx:Coverage_3_3_1_xquery_solution_in_xquery_use_cases a cov:ClauseCoverage ;
+    cov:clauseNumber "3-3-1-xquery-solution-in-xquery-use-cases" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The example query text is an XQuery query. Its class is xquery31:Query, owned by https://hiltonroscoe.com/ns/gufo/xquery#. This module does not redeclare that class. OWL 2 DL has no axiom that stores the example character sequence as the identity of that query." ;
+    rdfs:label "3-3-1-xquery-solution-in-xquery-use-cases coverage"@en .
+
+xqueryx:Coverage_3_3_2_a_solution_in_xqueryx a cov:ClauseCoverage ;
+    cov:clauseNumber "3-3-2-a-solution-in-xqueryx" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:sampleModule ;
+    rdfs:label "3-3-2-a-solution-in-xqueryx coverage"@en .
+
+xqueryx:Coverage_3_3_3_transformation_of_xqueryx_solution_into_xquery a cov:ClauseCoverage ;
+    cov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXTranslation ;
+    rdfs:label "3-3-3-transformation-of-xqueryx-solution-into-xquery coverage"@en .
+
+xqueryx:Coverage_3_4_1_xquery_solution_in_xquery_use_cases a cov:ClauseCoverage ;
+    cov:clauseNumber "3-4-1-xquery-solution-in-xquery-use-cases" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The example query text is an XQuery query. Its class is xquery31:Query, owned by https://hiltonroscoe.com/ns/gufo/xquery#. This module does not redeclare that class. OWL 2 DL has no axiom that stores the example character sequence as the identity of that query." ;
+    rdfs:label "3-4-1-xquery-solution-in-xquery-use-cases coverage"@en .
+
+xqueryx:Coverage_3_4_2_a_solution_in_xqueryx a cov:ClauseCoverage ;
+    cov:clauseNumber "3-4-2-a-solution-in-xqueryx" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:sampleModule ;
+    rdfs:label "3-4-2-a-solution-in-xqueryx coverage"@en .
+
+xqueryx:Coverage_3_4_3_transformation_of_xqueryx_solution_into_xquery a cov:ClauseCoverage ;
+    cov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXTranslation ;
+    rdfs:label "3-4-3-transformation-of-xqueryx-solution-into-xquery coverage"@en .
+
+xqueryx:Coverage_4_an_xml_schema_for_the_xquery_xml_syntax a cov:ClauseCoverage ;
+    cov:clauseNumber "4-an-xml-schema-for-the-xquery-xml-syntax" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXElement ;
+    rdfs:label "4-an-xml-schema-for-the-xquery-xml-syntax coverage"@en .
+
+xqueryx:Coverage_5_conformance a cov:ClauseCoverage ;
+    cov:clauseNumber "5-conformance" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXProcessor ;
+    cov:addressedBy xqueryx:XQueryXSyntaxConformance ;
+    rdfs:label "5-conformance coverage"@en .
+
+xqueryx:Coverage_a_references a cov:ClauseCoverage ;
+    cov:clauseNumber "a-references" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXRecommendation ;
+    rdfs:label "a-references coverage"@en .
+
+xqueryx:Coverage_RFC3023 a cov:ClauseCoverage ;
+    cov:clauseNumber "RFC3023" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The transform is an XSLT token mapping from an XQueryX document to XQuery text. OWL 2 DL cannot state that token mapping. The event that applies a mapping is xqueryx:XQueryXTranslation." ;
+    rdfs:label "RFC3023 coverage"@en .
+
+xqueryx:Coverage_c_1_introduction a cov:ClauseCoverage ;
+    cov:clauseNumber "c-1-introduction" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXMediaType ;
+    rdfs:label "c-1-introduction coverage"@en .
+
+xqueryx:Coverage_c_2_1_encoding_considerations a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-1-encoding-considerations" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Choosing a character encoding from the XML declaration is a byte-level procedure. OWL 2 DL has no procedure for that choice. The media type is xqueryx:XQueryXMediaType." ;
+    rdfs:label "c-2-1-encoding-considerations coverage"@en .
+
+xqueryx:Coverage_c_2_2_security_considerations a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-2-security-considerations" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The security note is operational advice about an untrusted query. OWL 2 DL has no axiom for that operational risk. The processor is xqueryx:XQueryXProcessor." ;
+    rdfs:label "c-2-2-security-considerations coverage"@en .
+
+xqueryx:Coverage_c_2_3_interoperability_considerations a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-3-interoperability-considerations" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXMediaType ;
+    rdfs:label "c-2-3-interoperability-considerations coverage"@en .
+
+xqueryx:Coverage_c_2_4_published_specification a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-4-published-specification" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXRecommendation ;
+    rdfs:label "c-2-4-published-specification coverage"@en .
+
+xqueryx:Coverage_c_2_5_applications_that_use_this_media_type a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-5-applications-that-use-this-media-type" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXProcessor ;
+    rdfs:label "c-2-5-applications-that-use-this-media-type coverage"@en .
+
+xqueryx:Coverage_c_2_6_1_recognizing_xquery_files_magic_numbers a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-6-1-recognizing-xquery-files-magic-numbers" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Recognizing a file by a byte prefix is a scan of octets. OWL 2 DL has no octet-scan procedure. The media type is xqueryx:XQueryXMediaType." ;
+    rdfs:label "c-2-6-1-recognizing-xquery-files-magic-numbers coverage"@en .
+
+xqueryx:Coverage_c_2_6_2_file_extensions a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-6-2-file-extensions" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXMediaType ;
+    rdfs:label "c-2-6-2-file-extensions coverage"@en .
+
+xqueryx:Coverage_c_2_6_3_macintosh_file_type_code_s a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-6-3-macintosh-file-type-code-s" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXMediaType ;
+    rdfs:label "c-2-6-3-macintosh-file-type-code-s coverage"@en .
+
+xqueryx:Coverage_c_2_7_person_and_email_address_to_contact_for_further_information a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-7-person-and-email-address-to-contact-for-further-information" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A contact record names a person and an email address. OWL 2 DL class axioms do not store that directory entry, and this ontology does not invent a person for it." ;
+    rdfs:label "c-2-7-person-and-email-address-to-contact-for-further-information coverage"@en .
+
+xqueryx:Coverage_c_2_8_intended_usage a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-8-intended-usage" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXMediaType ;
+    rdfs:label "c-2-8-intended-usage coverage"@en .
+
+xqueryx:Coverage_c_2_9_restrictions_on_usage a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-9-restrictions-on-usage" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXSyntaxConformance ;
+    rdfs:label "c-2-9-restrictions-on-usage coverage"@en .
+
+xqueryx:Coverage_c_2_10_author_change_controller a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-10-author-change-controller" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXRecommendation ;
+    rdfs:label "c-2-10-author-change-controller coverage"@en .
+
+xqueryx:Coverage_c_2_11_fragment_identifiers a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-11-fragment-identifiers" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:XQueryXMediaType ;
+    rdfs:label "c-2-11-fragment-identifiers coverage"@en .
+
+xqueryx:Coverage_d_1_1_incompatibilities_introduced_during_the_working_draft_period a cov:ClauseCoverage ;
+    cov:clauseNumber "d-1-1-incompatibilities-introduced-during-the-working-draft-period" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-1-1-incompatibilities-introduced-during-the-working-draft-period coverage"@en .
+
+xqueryx:Coverage_d_1_2_incompatibilities_introduced_before_publication_of_the_first_public_working_draft a cov:ClauseCoverage ;
+    cov:clauseNumber "d-1-2-incompatibilities-introduced-before-publication-of-the-first-public-working-draft" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-1-2-incompatibilities-introduced-before-publication-of-the-first-public-working-draft coverage"@en .
+
+xqueryx:Coverage_d_2_1_substantive_changes_introduced_during_the_last_call_period a cov:ClauseCoverage ;
+    cov:clauseNumber "d-2-1-substantive-changes-introduced-during-the-last-call-period" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-2-1-substantive-changes-introduced-during-the-last-call-period coverage"@en .
+
+xqueryx:Coverage_d_2_2_substantive_changes_introduced_during_the_working_draft_period a cov:ClauseCoverage ;
+    cov:clauseNumber "d-2-2-substantive-changes-introduced-during-the-working-draft-period" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-2-2-substantive-changes-introduced-during-the-working-draft-period coverage"@en .
+
+xqueryx:Coverage_d_2_3_substantive_changes_introduced_before_publication_of_the_first_public_working_draft a cov:ClauseCoverage ;
+    cov:clauseNumber "d-2-3-substantive-changes-introduced-before-publication-of-the-first-public-working-draft" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-2-3-substantive-changes-introduced-before-publication-of-the-first-public-working-draft coverage"@en .
+
+xqueryx:Coverage_d_3_1_minor_and_editorial_introduced_during_the_last_call_period a cov:ClauseCoverage ;
+    cov:clauseNumber "d-3-1-minor-and-editorial-introduced-during-the-last-call-period" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-3-1-minor-and-editorial-introduced-during-the-last-call-period coverage"@en .
+
+xqueryx:Coverage_d_3_2_minor_and_editorial_introduced_during_the_working_draft_period a cov:ClauseCoverage ;
+    cov:clauseNumber "d-3-2-minor-and-editorial-introduced-during-the-working-draft-period" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-3-2-minor-and-editorial-introduced-during-the-working-draft-period coverage"@en .
+
+xqueryx:Coverage_d_3_3_minor_and_editorial_introduced_before_publication_of_the_first_public_working_draft a cov:ClauseCoverage ;
+    cov:clauseNumber "d-3-3-minor-and-editorial-introduced-before-publication-of-the-first-public-working-draft" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "A change-log entry is editorial chronology of drafts. OWL 2 DL has no axiom that orders those draft dates. The modeled edition is the recommendation of 21 March 2017." ;
+    rdfs:label "d-3-3-minor-and-editorial-introduced-before-publication-of-the-first-public-working-draft coverage"@en .
+
+xqueryx:Coverage_44 a cov:ClauseCoverage ;
+    cov:clauseNumber "44" ;
+    cov:status "encoded" ;
+    cov:addressedBy xqueryx:WildcardElement ;
+    rdfs:label "44 coverage"@en .

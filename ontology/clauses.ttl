@@ -1,0 +1,539 @@
+@prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#clauses> a owl:Ontology ;
+    dc:title "gUFO-XQueryX 3.1 clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration for XQueryX 3.1, 21 March 2017. Numbers and headings only. Not part of the reasoned ontology."@en .
+
+xqueryx:Clause_xqueryx_3_1 a cov:Clause ;
+    cov:clauseNumber "xqueryx-3-1" ;
+    cov:clauseTitle "XQueryX 3.1"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "XQueryX 3.1"@en .
+
+xqueryx:Clause_w3c_recommendation_21_march_2017 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "w3c-recommendation-21-march-2017" ;
+    cov:clauseTitle "W3C Recommendation 21 March 2017"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "W3C Recommendation 21 March 2017"@en .
+
+xqueryx:Clause_abstract a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "Abstract"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "Abstract"@en .
+
+xqueryx:Clause_status_of_this_document a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:clauseTitle "Status of this Document"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "Status of this Document"@en .
+
+xqueryx:Clause_toc a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "toc" ;
+    cov:clauseTitle "Table of Contents"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "Table of Contents"@en .
+
+xqueryx:Clause_1_introduction a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "1-introduction" ;
+    cov:clauseTitle "1 Introduction"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "1 Introduction"@en .
+
+xqueryx:Clause_2_mapping_the_xquery_syntax a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    cov:clauseTitle "2 Mapping the XQuery Syntax"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "2 Mapping the XQuery Syntax"@en .
+
+xqueryx:Clause_3_examples_from_the_xml_query_use_cases_in_xml_syntax a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "3-examples-from-the-xml-query-use-cases-in-xml-syntax" ;
+    cov:clauseTitle "3 Examples from the XML Query Use Cases in XML Syntax"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "3 Examples from the XML Query Use Cases in XML Syntax"@en .
+
+xqueryx:Clause_3_1_example_1 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_examples_from_the_xml_query_use_cases_in_xml_syntax ;
+    cov:clauseNumber "3-1-example-1" ;
+    cov:clauseTitle "3.1 Example 1"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "3.1 Example 1"@en .
+
+xqueryx:Clause_3_1_1_xquery_solution_in_xquery_use_cases a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_1_example_1 ;
+    cov:clauseNumber "3-1-1-xquery-solution-in-xquery-use-cases" ;
+    cov:clauseTitle "3.1.1 XQuery solution in XQuery Use Cases:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.1.1 XQuery solution in XQuery Use Cases:"@en .
+
+xqueryx:Clause_3_1_2_a_solution_in_xqueryx a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_1_example_1 ;
+    cov:clauseNumber "3-1-2-a-solution-in-xqueryx" ;
+    cov:clauseTitle "3.1.2 A Solution in XQueryX:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.1.2 A Solution in XQueryX:"@en .
+
+xqueryx:Clause_3_1_3_transformation_of_xqueryx_solution_into_xquery a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_1_example_1 ;
+    cov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:clauseTitle "3.1.3 Transformation of XQueryX Solution into XQuery"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.1.3 Transformation of XQueryX Solution into XQuery"@en .
+
+xqueryx:Clause_3_1_4_corresponding_grammar_abstract_parse_tree a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_1_example_1 ;
+    cov:clauseNumber "3-1-4-corresponding-grammar-abstract-parse-tree" ;
+    cov:clauseTitle "3.1.4 Corresponding Grammar Abstract Parse Tree"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.1.4 Corresponding Grammar Abstract Parse Tree"@en .
+
+xqueryx:Clause_3_2_example_2 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_examples_from_the_xml_query_use_cases_in_xml_syntax ;
+    cov:clauseNumber "3-2-example-2" ;
+    cov:clauseTitle "3.2 Example 2"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "3.2 Example 2"@en .
+
+xqueryx:Clause_3_2_1_xquery_solution_in_xquery_use_cases a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_2_example_2 ;
+    cov:clauseNumber "3-2-1-xquery-solution-in-xquery-use-cases" ;
+    cov:clauseTitle "3.2.1 XQuery solution in XQuery Use Cases:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.2.1 XQuery solution in XQuery Use Cases:"@en .
+
+xqueryx:Clause_3_2_2_a_solution_in_xqueryx a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_2_example_2 ;
+    cov:clauseNumber "3-2-2-a-solution-in-xqueryx" ;
+    cov:clauseTitle "3.2.2 A solution in XQueryX:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.2.2 A solution in XQueryX:"@en .
+
+xqueryx:Clause_3_2_3_transformation_of_xqueryx_solution_into_xquery a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_2_example_2 ;
+    cov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:clauseTitle "3.2.3 Transformation of XQueryX Solution into XQuery"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.2.3 Transformation of XQueryX Solution into XQuery"@en .
+
+xqueryx:Clause_3_3_example_3 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_examples_from_the_xml_query_use_cases_in_xml_syntax ;
+    cov:clauseNumber "3-3-example-3" ;
+    cov:clauseTitle "3.3 Example 3"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "3.3 Example 3"@en .
+
+xqueryx:Clause_3_3_1_xquery_solution_in_xquery_use_cases a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_3_example_3 ;
+    cov:clauseNumber "3-3-1-xquery-solution-in-xquery-use-cases" ;
+    cov:clauseTitle "3.3.1 XQuery solution in XQuery Use Cases:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.3.1 XQuery solution in XQuery Use Cases:"@en .
+
+xqueryx:Clause_3_3_2_a_solution_in_xqueryx a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_3_example_3 ;
+    cov:clauseNumber "3-3-2-a-solution-in-xqueryx" ;
+    cov:clauseTitle "3.3.2 A solution in XQueryX:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.3.2 A solution in XQueryX:"@en .
+
+xqueryx:Clause_3_3_3_transformation_of_xqueryx_solution_into_xquery a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_3_example_3 ;
+    cov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:clauseTitle "3.3.3 Transformation of XQueryX Solution into XQuery"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.3.3 Transformation of XQueryX Solution into XQuery"@en .
+
+xqueryx:Clause_3_4_example_4 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_examples_from_the_xml_query_use_cases_in_xml_syntax ;
+    cov:clauseNumber "3-4-example-4" ;
+    cov:clauseTitle "3.4 Example 4"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "3.4 Example 4"@en .
+
+xqueryx:Clause_3_4_1_xquery_solution_in_xquery_use_cases a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_4_example_4 ;
+    cov:clauseNumber "3-4-1-xquery-solution-in-xquery-use-cases" ;
+    cov:clauseTitle "3.4.1 XQuery solution in XQuery Use Cases:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.4.1 XQuery solution in XQuery Use Cases:"@en .
+
+xqueryx:Clause_3_4_2_a_solution_in_xqueryx a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_4_example_4 ;
+    cov:clauseNumber "3-4-2-a-solution-in-xqueryx" ;
+    cov:clauseTitle "3.4.2 A solution in XQueryX:"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.4.2 A solution in XQueryX:"@en .
+
+xqueryx:Clause_3_4_3_transformation_of_xqueryx_solution_into_xquery a cov:Clause ;
+    cov:parentClause xqueryx:Clause_3_4_example_4 ;
+    cov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    cov:clauseTitle "3.4.3 Transformation of XQueryX Solution into XQuery"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "3.4.3 Transformation of XQueryX Solution into XQuery"@en .
+
+xqueryx:Clause_4_an_xml_schema_for_the_xquery_xml_syntax a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "4-an-xml-schema-for-the-xquery-xml-syntax" ;
+    cov:clauseTitle "4 An XML Schema for the XQuery XML Syntax"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "4 An XML Schema for the XQuery XML Syntax"@en .
+
+xqueryx:Clause_5_conformance a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "5-conformance" ;
+    cov:clauseTitle "5 Conformance"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "5 Conformance"@en .
+
+xqueryx:Clause_a_references a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "a-references" ;
+    cov:clauseTitle "A References"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "A References"@en .
+
+xqueryx:Clause_RFC3023 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "RFC3023" ;
+    cov:clauseTitle "B Transforming XQueryX to XQuery"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "B Transforming XQueryX to XQuery"@en .
+
+xqueryx:Clause_c_the_application_xquery_xml_media_type a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "c-the-application-xquery-xml-media-type" ;
+    cov:clauseTitle "C The application/xquery+xml Media Type"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "C The application/xquery+xml Media Type"@en .
+
+xqueryx:Clause_c_1_introduction a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_the_application_xquery_xml_media_type ;
+    cov:clauseNumber "c-1-introduction" ;
+    cov:clauseTitle "C.1 Introduction"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.1 Introduction"@en .
+
+xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_the_application_xquery_xml_media_type ;
+    cov:clauseNumber "c-2-registration-of-mime-media-type-application-xquery-xml" ;
+    cov:clauseTitle "C.2 Registration of MIME Media Type application/xquery+xml"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "C.2 Registration of MIME Media Type application/xquery+xml"@en .
+
+xqueryx:Clause_c_2_1_encoding_considerations a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-1-encoding-considerations" ;
+    cov:clauseTitle "C.2.1 Encoding Considerations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.1 Encoding Considerations"@en .
+
+xqueryx:Clause_c_2_2_security_considerations a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-2-security-considerations" ;
+    cov:clauseTitle "C.2.2 Security Considerations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.2 Security Considerations"@en .
+
+xqueryx:Clause_c_2_3_interoperability_considerations a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-3-interoperability-considerations" ;
+    cov:clauseTitle "C.2.3 Interoperability Considerations"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.3 Interoperability Considerations"@en .
+
+xqueryx:Clause_c_2_4_published_specification a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-4-published-specification" ;
+    cov:clauseTitle "C.2.4 Published specification"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.4 Published specification"@en .
+
+xqueryx:Clause_c_2_5_applications_that_use_this_media_type a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-5-applications-that-use-this-media-type" ;
+    cov:clauseTitle "C.2.5 Applications That Use This Media Type"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.5 Applications That Use This Media Type"@en .
+
+xqueryx:Clause_c_2_6_additional_information a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-6-additional-information" ;
+    cov:clauseTitle "C.2.6 Additional Information"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "C.2.6 Additional Information"@en .
+
+xqueryx:Clause_c_2_6_1_recognizing_xquery_files_magic_numbers a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_6_additional_information ;
+    cov:clauseNumber "c-2-6-1-recognizing-xquery-files-magic-numbers" ;
+    cov:clauseTitle "C.2.6.1 Recognizing XQuery Files (\"Magic Numbers\")"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.6.1 Recognizing XQuery Files (\"Magic Numbers\")"@en .
+
+xqueryx:Clause_c_2_6_2_file_extensions a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_6_additional_information ;
+    cov:clauseNumber "c-2-6-2-file-extensions" ;
+    cov:clauseTitle "C.2.6.2 File Extensions"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.6.2 File Extensions"@en .
+
+xqueryx:Clause_c_2_6_3_macintosh_file_type_code_s a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_6_additional_information ;
+    cov:clauseNumber "c-2-6-3-macintosh-file-type-code-s" ;
+    cov:clauseTitle "C.2.6.3 Macintosh File Type Code(s)"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.6.3 Macintosh File Type Code(s)"@en .
+
+xqueryx:Clause_c_2_7_person_and_email_address_to_contact_for_further_information a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-7-person-and-email-address-to-contact-for-further-information" ;
+    cov:clauseTitle "C.2.7 Person and Email Address to Contact For Further Information"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.7 Person and Email Address to Contact For Further Information"@en .
+
+xqueryx:Clause_c_2_8_intended_usage a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-8-intended-usage" ;
+    cov:clauseTitle "C.2.8 Intended Usage"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.8 Intended Usage"@en .
+
+xqueryx:Clause_c_2_9_restrictions_on_usage a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-9-restrictions-on-usage" ;
+    cov:clauseTitle "C.2.9 Restrictions on usage"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.9 Restrictions on usage"@en .
+
+xqueryx:Clause_c_2_10_author_change_controller a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-10-author-change-controller" ;
+    cov:clauseTitle "C.2.10 Author/Change Controller"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.10 Author/Change Controller"@en .
+
+xqueryx:Clause_c_2_11_fragment_identifiers a cov:Clause ;
+    cov:parentClause xqueryx:Clause_c_2_registration_of_mime_media_type_application_xquery_xml ;
+    cov:clauseNumber "c-2-11-fragment-identifiers" ;
+    cov:clauseTitle "C.2.11 Fragment Identifiers"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "C.2.11 Fragment Identifiers"@en .
+
+xqueryx:Clause_d_change_log_non_normative a cov:Clause ;
+    cov:parentClause xqueryx:Clause_xqueryx_3_1 ;
+    cov:clauseNumber "d-change-log-non-normative" ;
+    cov:clauseTitle "D Change log (Non-Normative)"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "D Change log (Non-Normative)"@en .
+
+xqueryx:Clause_d_1_incompatibilities a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_change_log_non_normative ;
+    cov:clauseNumber "d-1-incompatibilities" ;
+    cov:clauseTitle "D.1 Incompatibilities"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "D.1 Incompatibilities"@en .
+
+xqueryx:Clause_d_1_1_incompatibilities_introduced_during_the_working_draft_period a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_1_incompatibilities ;
+    cov:clauseNumber "d-1-1-incompatibilities-introduced-during-the-working-draft-period" ;
+    cov:clauseTitle "D.1.1 Incompatibilities introduced during the Working Draft period"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.1.1 Incompatibilities introduced during the Working Draft period"@en .
+
+xqueryx:Clause_d_1_2_incompatibilities_introduced_before_publication_of_the_first_public_working_draft a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_1_incompatibilities ;
+    cov:clauseNumber "d-1-2-incompatibilities-introduced-before-publication-of-the-first-public-working-draft" ;
+    cov:clauseTitle "D.1.2 Incompatibilities introduced before publication of the First Public Working Draft"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.1.2 Incompatibilities introduced before publication of the First Public Working Draft"@en .
+
+xqueryx:Clause_d_2_substantive_changes a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_change_log_non_normative ;
+    cov:clauseNumber "d-2-substantive-changes" ;
+    cov:clauseTitle "D.2 Substantive changes"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "D.2 Substantive changes"@en .
+
+xqueryx:Clause_d_2_1_substantive_changes_introduced_during_the_last_call_period a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_2_substantive_changes ;
+    cov:clauseNumber "d-2-1-substantive-changes-introduced-during-the-last-call-period" ;
+    cov:clauseTitle "D.2.1 Substantive changes introduced during the Last Call period"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.2.1 Substantive changes introduced during the Last Call period"@en .
+
+xqueryx:Clause_d_2_2_substantive_changes_introduced_during_the_working_draft_period a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_2_substantive_changes ;
+    cov:clauseNumber "d-2-2-substantive-changes-introduced-during-the-working-draft-period" ;
+    cov:clauseTitle "D.2.2 Substantive changes introduced during the Working Draft period"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.2.2 Substantive changes introduced during the Working Draft period"@en .
+
+xqueryx:Clause_d_2_3_substantive_changes_introduced_before_publication_of_the_first_public_working_draft a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_2_substantive_changes ;
+    cov:clauseNumber "d-2-3-substantive-changes-introduced-before-publication-of-the-first-public-working-draft" ;
+    cov:clauseTitle "D.2.3 Substantive changes introduced before publication of the First Public Working Draft"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.2.3 Substantive changes introduced before publication of the First Public Working Draft"@en .
+
+xqueryx:Clause_d_3_minor_and_editorial_changes a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_change_log_non_normative ;
+    cov:clauseNumber "d-3-minor-and-editorial-changes" ;
+    cov:clauseTitle "D.3 Minor and Editorial changes"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf false ;
+    rdfs:label "D.3 Minor and Editorial changes"@en .
+
+xqueryx:Clause_d_3_1_minor_and_editorial_introduced_during_the_last_call_period a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_3_minor_and_editorial_changes ;
+    cov:clauseNumber "d-3-1-minor-and-editorial-introduced-during-the-last-call-period" ;
+    cov:clauseTitle "D.3.1 Minor and Editorial introduced during the Last Call period"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.3.1 Minor and Editorial introduced during the Last Call period"@en .
+
+xqueryx:Clause_d_3_2_minor_and_editorial_introduced_during_the_working_draft_period a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_3_minor_and_editorial_changes ;
+    cov:clauseNumber "d-3-2-minor-and-editorial-introduced-during-the-working-draft-period" ;
+    cov:clauseTitle "D.3.2 Minor and Editorial introduced during the Working Draft period"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.3.2 Minor and Editorial introduced during the Working Draft period"@en .
+
+xqueryx:Clause_d_3_3_minor_and_editorial_introduced_before_publication_of_the_first_public_working_draft a cov:Clause ;
+    cov:parentClause xqueryx:Clause_d_3_minor_and_editorial_changes ;
+    cov:clauseNumber "d-3-3-minor-and-editorial-introduced-before-publication-of-the-first-public-working-draft" ;
+    cov:clauseTitle "D.3.3 Minor and Editorial introduced before publication of the First Public Working Draft"@en ;
+    cov:isNormative false ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "D.3.3 Minor and Editorial introduced before publication of the First Public Working Draft"@en .
+
+xqueryx:Clause_44 a cov:Clause ;
+    cov:parentClause xqueryx:Clause_4_an_xml_schema_for_the_xquery_xml_syntax ;
+    cov:clauseNumber "44" ;
+    cov:clauseTitle "Wildcard"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "44 Wildcard"@en .
