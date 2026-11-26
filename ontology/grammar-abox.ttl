@@ -1,0 +1,51 @@
+@prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Sample individuals. This module does not import the spine IRI.
+# The gate copies these axioms into the spine.
+# The two object properties are declared again here so the triples below
+# parse as object-property assertions. markup:defines is the markup property.
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#grammar-abox> a owl:Ontology ;
+    dc:title "gUFO-XQueryX 3.1 grammar examples"@en ;
+    rdfs:comment "One recommendation, one language, one document, one module element, one processor, one run, and one translation."@en .
+
+xqueryx:documentElement a owl:ObjectProperty .
+xqueryx:translatesDocument a owl:ObjectProperty .
+markup:defines a owl:ObjectProperty .
+
+xqueryx:sampleRecommendation a xqueryx:XQueryXRecommendation ;
+    markup:defines xqueryx:sampleLanguage ;
+    rdfs:label "sample XQueryX recommendation"@en .
+
+xqueryx:sampleLanguage a xqueryx:XQueryXLanguage ;
+    rdfs:label "sample XQueryX language"@en .
+
+xqueryx:sampleDocument a xqueryx:XQueryXDocument ;
+    xqueryx:documentElement xqueryx:sampleModule ;
+    rdfs:label "sample XQueryX document"@en .
+
+xqueryx:sampleModule a xqueryx:ModuleElement ;
+    rdfs:label "sample module element"@en .
+
+xqueryx:sampleMain a xqueryx:MainModuleElement ;
+    rdfs:label "sample main-module element"@en .
+
+xqueryx:sampleProcessor a xqueryx:XQueryXProcessor ;
+    rdfs:label "sample XQueryX processor"@en .
+
+xqueryx:sampleRun a xqueryx:XQueryXRun ;
+    rdfs:label "sample XQueryX run"@en .
+
+xqueryx:sampleTranslation a xqueryx:XQueryXTranslation ;
+    xqueryx:translatesDocument xqueryx:sampleDocument ;
+    rdfs:label "sample XQueryX translation"@en .
+
+xqueryx:sampleMedia a xqueryx:XQueryXMediaType ;
+    rdfs:label "sample XQueryX media type"@en .
+
+xqueryx:sampleSyntax a xqueryx:XQueryXSyntaxConformance ;
+    rdfs:label "sample XQueryX syntax conformance"@en .
