@@ -1,0 +1,26 @@
+machine XqxTranslate /* Abstract mapping. xqueryx:XQueryXTranslation takes one XQueryX document to XQuery text. */
+
+sees XqxTranslation
+
+variables
+  phase /* pending before the mapping, translated after it. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION /* The mapping has not run. */
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event translate /* One document is mapped. The query text is a separate individual, named in the refinement. */
+  any doc
+  where
+  @grd_phase phase=pending
+  @grd_doc doc∈Document
+  then
+  @act_phase phase ≔ translated
+  end
+
+end
