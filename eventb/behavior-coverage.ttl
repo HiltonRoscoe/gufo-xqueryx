@@ -1,0 +1,292 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix xqueryx: <https://hiltonroscoe.com/ns/gufo/xqueryx#> .
+@prefix xquery31: <https://hiltonroscoe.com/ns/gufo/xquery#> .
+
+# Behavioral sentences of XQueryX 3.1.
+# Not part of the reasoned ontology. No reasoned module imports this
+# document or the vocabulary. Rows name OWL IRIs. They do not owl:imports
+# the grammar module. Markup and XQuery 3.1 machines are not restated.
+# XQuery 3.1 main is 14db321b1bb45e2466803a6661ab6514eb3deb30.
+
+<https://hiltonroscoe.com/ns/gufo/xqueryx#eventb-behavior> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "XQueryX 3.1 behavioral Event-B coverage"@en ;
+    rdfs:comment "The stylesheet mapping from an XQueryX document to XQuery text. Rejected formulas are recorded with the EventBText message. They are not flags."@en .
+
+xqueryx:Behavior-document a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "context" ;
+    ebcov:subject xqueryx:XQueryXDocument ;
+    ebcov:rodinComponent "XqxTranslation.buc" ;
+    ebcov:rodinElement "Document" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXDocument; class: Transition; claim: carrier set of the document. The document stays distinct from the query text and from a run."@en ;
+    rdfs:label "document Event-B coverage"@en .
+
+xqueryx:Behavior-query a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "context" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rodinComponent "XqxTranslation.buc" ;
+    ebcov:rodinElement "Query" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: carrier set of the query text. The query stays distinct from the document and from xquery31:QueryRun."@en ;
+    rdfs:label "query Event-B coverage"@en .
+
+xqueryx:Behavior-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XqxTranslation.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: phase pending or translated. Phase is machine state. pending and translated are not a gUFO class."@en ;
+    rdfs:label "phase Event-B coverage"@en .
+
+xqueryx:Behavior-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XqxTranslation.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: pending and translated partition the phase. The partition is machine state."@en ;
+    rdfs:label "phases Event-B coverage"@en .
+
+xqueryx:Behavior-phase-var a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "XqxTranslate.bum" ;
+    ebcov:rodinElement "phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: the phase variable. It is not a second OWL class and it does not rewrite translatesDocument."@en ;
+    rdfs:label "phase-var Event-B coverage"@en .
+
+xqueryx:Behavior-typing-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "XqxTranslate.bum" ;
+    ebcov:rodinElement "typing_phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: the phase stays in Phase."@en ;
+    rdfs:label "typing-phase Event-B coverage"@en .
+
+xqueryx:Behavior-translate a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "machine" ;
+    ebcov:subject xqueryx:XQueryXTranslation ;
+    ebcov:subject xqueryx:XQueryXDocument ;
+    ebcov:rodinComponent "XqxTranslate.bum" ;
+    ebcov:rodinElement "translate" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "doc∈Document" ;
+    ebcov:action "phase ≔ translated" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXDocument; class: Transition; claim: a pending document becomes translated. The examples and the appendix B stylesheet are this same mapping. The document is not identified with the query."@en ;
+    rdfs:label "translate Event-B coverage"@en .
+
+xqueryx:Behavior-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "XqxTranslate_flag.bum" ;
+    ebcov:rodinElement "translatedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: translatedFlag. The flag is the machine view of the translated phase. It is not a second OWL class and it is not a stand-in for a rejected formula."@en ;
+    rdfs:label "flag Event-B coverage"@en .
+
+xqueryx:Behavior-typing-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "XqxTranslate_flag.bum" ;
+    ebcov:rodinElement "typing_flag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: the flag stays in BOOL."@en ;
+    rdfs:label "typing-flag Event-B coverage"@en .
+
+xqueryx:Behavior-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xqueryx:XQueryXTranslation ;
+    ebcov:rodinComponent "XqxTranslate_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: none; class: Transition; claim: phase=translated exactly when translatedFlag is TRUE. The gluing invariant links the retained phase to the new flag."@en ;
+    rdfs:label "glue Event-B coverage"@en .
+
+xqueryx:Behavior-translate-done a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "3-1-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-2-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-3-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "3-4-3-transformation-of-xqueryx-solution-into-xquery" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xqueryx:XQueryXTranslation ;
+    ebcov:subject xqueryx:XQueryXDocument ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rodinComponent "XqxTranslate_flag.bum" ;
+    ebcov:rodinElement "translate_done" ;
+    ebcov:refines "translate" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "doc∈Document" ;
+    ebcov:guard "query∈Query" ;
+    ebcov:action "phase ≔ translated" ;
+    ebcov:action "translatedFlag ≔ TRUE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: the mapping ends translated and names one query individual. This event refines translate. The character spelling of the query is recorded, not assigned here."@en ;
+    rdfs:label "translate-done Event-B coverage"@en .
+
+xqueryx:Behavior-reject-concatenate a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: rendered fragments are concatenated. EventBText rejects it: not Event-B text at '⌢' in text ≔ left ⌢ right. The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-concatenate Event-B coverage"@en .
+
+xqueryx:Behavior-reject-each-child a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:XQueryXElement ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXElement; class: Transition; claim: each child element is rendered. EventBText rejects it: not Event-B text at '∀' in ∀child·child∈children⇒rendered(child). The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-each-child Event-B coverage"@en .
+
+xqueryx:Behavior-reject-delimiter a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: a delimiter is omitted after the last child. EventBText rejects it: not Event-B text at '¬' in ¬(position=last). The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-delimiter Event-B coverage"@en .
+
+xqueryx:Behavior-reject-literal a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: the stylesheet writes a punctuation literal. EventBText rejects it: not Event-B text at '\"' in text ≔ \"(\". The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-literal Event-B coverage"@en .
+
+xqueryx:Behavior-reject-replace a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "2-mapping-the-xquery-syntax" ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: a quoted literal replaces each escaped character. EventBText rejects fixed ≔ replace(text,from,to): has unknown operator replace. The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-replace Event-B coverage"@en .
+
+xqueryx:Behavior-reject-encode a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Transition; claim: a version-declaration encoding is applied to the result text. EventBText rejects body ≔ encode(text,enc): has unknown operator encode. The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-encode Event-B coverage"@en .
+
+xqueryx:Behavior-reject-top a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:XQueryXDocument ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXDocument; class: Transition; claim: a top-level element other than module stops the mapping. EventBText rejects it: not Event-B text at '¬' in ¬(top=module). The sentence is recorded. It is not a flag and it is not an action of a machine. xqueryx:ModuleElement stays the permitted element class."@en ;
+    rdfs:label "reject-top Event-B coverage"@en .
+
+xqueryx:Behavior-reject-reserved a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:FunctionNameElement ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#FunctionNameElement; class: Transition; claim: an unqualified reserved function name stops the mapping. The function-call template and the named-function-ref template state the same condition. EventBText rejects it: not Event-B text at '¬' in ¬(prefix∈Name)∧(name=node∨name=item). The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-reserved Event-B coverage"@en .
+
+xqueryx:Behavior-reject-eqname a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:EQNameElement ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#EQNameElement; class: Transition; claim: an EQName that carries both a prefix and a URI stops the mapping. EventBText rejects name↦prefix∈hasPrefix: ill-typed name↦prefix∈hasPrefix. EventBText rejects name↦uri∈hasUri: ill-typed name↦uri∈hasUri. The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-eqname Event-B coverage"@en .
+
+xqueryx:Behavior-reject-xmlns-prefix a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:AttributeNameElement ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#AttributeNameElement; class: Transition; claim: an attribute name whose prefix is xmlns stops the mapping. EventBText rejects name↦prefix∈hasPrefix: ill-typed name↦prefix∈hasPrefix. The sentence is recorded. It is not a flag and it is not an action of a machine. The prefix token is not xqueryx:PrefixElement."@en ;
+    rdfs:label "reject-xmlns-prefix Event-B coverage"@en .
+
+xqueryx:Behavior-reject-xmlns-name a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:AttributeNameElement ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#AttributeNameElement; class: Transition; claim: an attribute name whose local name is xmlns stops the mapping. EventBText rejects name↦local∈hasName: ill-typed name↦local∈hasName. The sentence is recorded. It is not a flag and it is not an action of a machine."@en ;
+    rdfs:label "reject-xmlns-name Event-B coverage"@en .
+
+xqueryx:Behavior-semantics a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "RFC3023" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xquery31:Query ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXTranslation; carrier: https://hiltonroscoe.com/ns/gufo/xquery#Query; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xqsem#. The stylesheet says the result has the same semantics as the input under the formal semantics of 14 December 2010. The grammar document does not import that ontology. The inference rules are not restated."@en ;
+    rdfs:label "semantics Event-B coverage"@en .
+
+xqueryx:Behavior-update a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "c-2-2-security-considerations" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xqup#language. The security note says the optional update facility can create and update persistent data. The grammar document does not import that ontology, and this development does not add a pending-update event."@en ;
+    rdfs:label "update Event-B coverage"@en .
+
+xqueryx:Behavior-functions a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "c-2-2-security-considerations" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xpath-functions#. The note names fn:doc, fn:doc-available, and fn:transform. The grammar document does not import the functions ontology. Those applications are not restated."@en ;
+    rdfs:label "functions Event-B coverage"@en .
+
+xqueryx:Behavior-sandbox a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "c-2-2-security-considerations" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:XQueryXProcessor ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXProcessor; class: Undetermined; claim: unresolved. The note says an untrusted query should be sandboxed or disabled, and that an implementation may limit processor and memory use. The edition does not choose one after-state."@en ;
+    rdfs:label "sandbox Event-B coverage"@en .
+
+xqueryx:Behavior-magic a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "c-2-6-1-recognizing-xquery-files-magic-numbers" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xqueryx:XQueryXDocument ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xqueryx#XQueryXDocument; class: Undetermined; claim: unresolved. The edition says no byte sequence can be depended on to identify an XQueryX document, so recognition has no single after-state. The namespace string on the document is a classification and stays in OWL."@en ;
+    rdfs:label "magic Event-B coverage"@en .
