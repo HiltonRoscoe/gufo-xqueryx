@@ -1,0 +1,15 @@
+context XqxTranslation /* Carrier sets for the XQueryX stylesheet mapping. Document is xqueryx:XQueryXDocument. Query is xquery31:Query. The two stay distinct, and neither is a run. Phase is machine state and is not a gUFO class. */
+
+sets
+  Document /* Individuals of xqueryx:XQueryXDocument. */
+  Query /* Individuals of xquery31:Query, the text the mapping produces. */
+  Phase /* pending before the mapping, translated after it. */
+
+constants
+  pending
+  translated
+
+axioms
+  @phases partition(Phase,{pending},{translated}) /* The two phases are distinct and exhaust Phase. */
+
+end
