@@ -1,0 +1,35 @@
+machine XqxTranslate_flag /* Concrete flag refinement. translatedFlag is true exactly when the phase is translated. */
+
+refines XqxTranslate
+
+sees XqxTranslation
+
+variables
+  phase /* Retained from the abstract machine. */
+  translatedFlag /* Flag for a completed mapping. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag translatedFlag∈BOOL
+  @glue phase=translated⇔translatedFlag=TRUE /* The flag tracks the translated phase and nothing else. */
+
+events
+  event INITIALISATION /* Pending, and not yet mapped. */
+  then
+  @init_phase phase ≔ pending
+  @init_flag translatedFlag ≔ FALSE
+  end
+
+  event translate_done /* The mapping yields one query individual. */
+  refines translate
+  any doc query
+  where
+  @grd_phase phase=pending
+  @grd_doc doc∈Document
+  @grd_query query∈Query
+  then
+  @act_phase phase ≔ translated
+  @act_flag translatedFlag ≔ TRUE
+  end
+
+end
